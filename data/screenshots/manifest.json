@@ -1,0 +1,584 @@
+[
+ {
+  "id": "drive_shaft",
+  "style": "white",
+  "variant": "white",
+  "input": "inputs/white/drive_shaft.png",
+  "png": "inputs/white/drive_shaft.png",
+  "body_png": "gt/body/drive_shaft.png",
+  "body_svg": "gt/body/drive_shaft.svg",
+  "body_mask": "gt/masks/drive_shaft_body.png",
+  "annotation_png": "gt/annotation/drive_shaft.png",
+  "annotation_svg": "gt/annotation/drive_shaft.svg",
+  "annotation_mask": "gt/masks/drive_shaft_annotation.png",
+  "layers": {
+   "body": "gt/masks/drive_shaft_body.png",
+   "annotation": "gt/masks/drive_shaft_annotation.png"
+  },
+  "body_px": 11389,
+  "annotation_px": 13214,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 13,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#1f1f1f",
+   "annotation": "#d62728",
+   "centerline": "#2ca02c"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 464,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   464
+  ],
+  "scale": 6.743438,
+  "source": "drive_shaft.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.03287,
+  "dxf_layers": 8,
+  "entities": {
+   "CIRCLE": 20,
+   "POLYLINE": 95,
+   "LINE": 32,
+   "ARC": 9
+  }
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_blur",
+  "variant": "white_blur",
+  "input": "inputs/white_blur/drive_shaft.png",
+  "png": "inputs/white_blur/drive_shaft.png",
+  "body_png": "gt/body/drive_shaft.png",
+  "body_svg": "gt/body/drive_shaft.svg",
+  "body_mask": "gt/masks/drive_shaft_body.png",
+  "annotation_png": "gt/annotation/drive_shaft.png",
+  "annotation_svg": "gt/annotation/drive_shaft.svg",
+  "annotation_mask": "gt/masks/drive_shaft_annotation.png",
+  "layers": {
+   "body": "gt/masks/drive_shaft_body.png",
+   "annotation": "gt/masks/drive_shaft_annotation.png"
+  },
+  "body_px": 11389,
+  "annotation_px": 13214,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 13,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#1f1f1f",
+   "annotation": "#d62728",
+   "centerline": "#2ca02c"
+  },
+  "blur": 1.2,
+  "width": 1600,
+  "height": 464,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   464
+  ],
+  "scale": 6.743438,
+  "source": "drive_shaft.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.04444,
+  "dxf_layers": 8,
+  "entities": {
+   "CIRCLE": 20,
+   "POLYLINE": 95,
+   "LINE": 32,
+   "ARC": 9
+  }
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_bold",
+  "variant": "white_bold",
+  "input": "inputs/white_bold/drive_shaft.png",
+  "png": "inputs/white_bold/drive_shaft.png",
+  "body_png": "gt/body/drive_shaft.png",
+  "body_svg": "gt/body/drive_shaft.svg",
+  "body_mask": "gt/masks/drive_shaft_body.png",
+  "annotation_png": "gt/annotation/drive_shaft.png",
+  "annotation_svg": "gt/annotation/drive_shaft.svg",
+  "annotation_mask": "gt/masks/drive_shaft_annotation.png",
+  "layers": {
+   "body": "gt/masks/drive_shaft_body.png",
+   "annotation": "gt/masks/drive_shaft_annotation.png"
+  },
+  "body_px": 11389,
+  "annotation_px": 13214,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 13,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#000000",
+   "annotation": "#e03131",
+   "centerline": "#2f9e44"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 464,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   464
+  ],
+  "scale": 6.743438,
+  "source": "drive_shaft.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.03283,
+  "dxf_layers": 8,
+  "entities": {
+   "CIRCLE": 20,
+   "POLYLINE": 95,
+   "LINE": 32,
+   "ARC": 9
+  }
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_soft",
+  "variant": "white_soft",
+  "input": "inputs/white_soft/drive_shaft.png",
+  "png": "inputs/white_soft/drive_shaft.png",
+  "body_png": "gt/body/drive_shaft.png",
+  "body_svg": "gt/body/drive_shaft.svg",
+  "body_mask": "gt/masks/drive_shaft_body.png",
+  "annotation_png": "gt/annotation/drive_shaft.png",
+  "annotation_svg": "gt/annotation/drive_shaft.svg",
+  "annotation_mask": "gt/masks/drive_shaft_annotation.png",
+  "layers": {
+   "body": "gt/masks/drive_shaft_body.png",
+   "annotation": "gt/masks/drive_shaft_annotation.png"
+  },
+  "body_px": 11389,
+  "annotation_px": 13214,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 13,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#2b2b2b",
+   "annotation": "#c92a2a",
+   "centerline": "#37b24d"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 464,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   464
+  ],
+  "scale": 6.743438,
+  "source": "drive_shaft.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.0321,
+  "dxf_layers": 8,
+  "entities": {
+   "CIRCLE": 20,
+   "POLYLINE": 95,
+   "LINE": 32,
+   "ARC": 9
+  }
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_alt",
+  "variant": "white_alt",
+  "input": "inputs/white_alt/drive_shaft.png",
+  "png": "inputs/white_alt/drive_shaft.png",
+  "body_png": "gt/body/drive_shaft.png",
+  "body_svg": "gt/body/drive_shaft.svg",
+  "body_mask": "gt/masks/drive_shaft_body.png",
+  "annotation_png": "gt/annotation/drive_shaft.png",
+  "annotation_svg": "gt/annotation/drive_shaft.svg",
+  "annotation_mask": "gt/masks/drive_shaft_annotation.png",
+  "layers": {
+   "body": "gt/masks/drive_shaft_body.png",
+   "annotation": "gt/masks/drive_shaft_annotation.png"
+  },
+  "body_px": 11389,
+  "annotation_px": 13214,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 13,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#262626",
+   "annotation": "#e8590c",
+   "centerline": "#0ca678"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 464,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   464
+  ],
+  "scale": 6.743438,
+  "source": "drive_shaft.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.03222,
+  "dxf_layers": 8,
+  "entities": {
+   "CIRCLE": 20,
+   "POLYLINE": 95,
+   "LINE": 32,
+   "ARC": 9
+  }
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_alt2",
+  "variant": "white_alt2",
+  "input": "inputs/white_alt2/drive_shaft.png",
+  "png": "inputs/white_alt2/drive_shaft.png",
+  "body_png": "gt/body/drive_shaft.png",
+  "body_svg": "gt/body/drive_shaft.svg",
+  "body_mask": "gt/masks/drive_shaft_body.png",
+  "annotation_png": "gt/annotation/drive_shaft.png",
+  "annotation_svg": "gt/annotation/drive_shaft.svg",
+  "annotation_mask": "gt/masks/drive_shaft_annotation.png",
+  "layers": {
+   "body": "gt/masks/drive_shaft_body.png",
+   "annotation": "gt/masks/drive_shaft_annotation.png"
+  },
+  "body_px": 11389,
+  "annotation_px": 13214,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 13,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#1a1a1a",
+   "annotation": "#ff4d4f",
+   "centerline": "#51cf66"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 464,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   464
+  ],
+  "scale": 6.743438,
+  "source": "drive_shaft.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.03135,
+  "dxf_layers": 8,
+  "entities": {
+   "CIRCLE": 20,
+   "POLYLINE": 95,
+   "LINE": 32,
+   "ARC": 9
+  }
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white",
+  "variant": "white",
+  "input": "inputs/white/gripper_assembly_new.png",
+  "png": "inputs/white/gripper_assembly_new.png",
+  "body_png": "gt/body/gripper_assembly_new.png",
+  "body_svg": "gt/body/gripper_assembly_new.svg",
+  "body_mask": "gt/masks/gripper_assembly_new_body.png",
+  "annotation_png": "gt/annotation/gripper_assembly_new.png",
+  "annotation_svg": "gt/annotation/gripper_assembly_new.svg",
+  "annotation_mask": "gt/masks/gripper_assembly_new_annotation.png",
+  "layers": {
+   "body": "gt/masks/gripper_assembly_new_body.png",
+   "annotation": "gt/masks/gripper_assembly_new_annotation.png"
+  },
+  "body_px": 56924,
+  "annotation_px": 33102,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 168,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#1f1f1f",
+   "annotation": "#d62728",
+   "centerline": "#2ca02c"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 1285,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   1285
+  ],
+  "scale": 1.89728,
+  "source": "gripper_assembly_new.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.04241,
+  "dxf_layers": 23,
+  "entities": {
+   "LINE": 808,
+   "LWPOLYLINE": 13,
+   "POLYLINE": 440,
+   "CIRCLE": 92,
+   "ARC": 156
+  }
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_blur",
+  "variant": "white_blur",
+  "input": "inputs/white_blur/gripper_assembly_new.png",
+  "png": "inputs/white_blur/gripper_assembly_new.png",
+  "body_png": "gt/body/gripper_assembly_new.png",
+  "body_svg": "gt/body/gripper_assembly_new.svg",
+  "body_mask": "gt/masks/gripper_assembly_new_body.png",
+  "annotation_png": "gt/annotation/gripper_assembly_new.png",
+  "annotation_svg": "gt/annotation/gripper_assembly_new.svg",
+  "annotation_mask": "gt/masks/gripper_assembly_new_annotation.png",
+  "layers": {
+   "body": "gt/masks/gripper_assembly_new_body.png",
+   "annotation": "gt/masks/gripper_assembly_new_annotation.png"
+  },
+  "body_px": 56924,
+  "annotation_px": 33102,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 168,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#1f1f1f",
+   "annotation": "#d62728",
+   "centerline": "#2ca02c"
+  },
+  "blur": 1.2,
+  "width": 1600,
+  "height": 1285,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   1285
+  ],
+  "scale": 1.89728,
+  "source": "gripper_assembly_new.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.05958,
+  "dxf_layers": 23,
+  "entities": {
+   "LINE": 808,
+   "LWPOLYLINE": 13,
+   "POLYLINE": 440,
+   "CIRCLE": 92,
+   "ARC": 156
+  }
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_bold",
+  "variant": "white_bold",
+  "input": "inputs/white_bold/gripper_assembly_new.png",
+  "png": "inputs/white_bold/gripper_assembly_new.png",
+  "body_png": "gt/body/gripper_assembly_new.png",
+  "body_svg": "gt/body/gripper_assembly_new.svg",
+  "body_mask": "gt/masks/gripper_assembly_new_body.png",
+  "annotation_png": "gt/annotation/gripper_assembly_new.png",
+  "annotation_svg": "gt/annotation/gripper_assembly_new.svg",
+  "annotation_mask": "gt/masks/gripper_assembly_new_annotation.png",
+  "layers": {
+   "body": "gt/masks/gripper_assembly_new_body.png",
+   "annotation": "gt/masks/gripper_assembly_new_annotation.png"
+  },
+  "body_px": 56924,
+  "annotation_px": 33102,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 168,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#000000",
+   "annotation": "#e03131",
+   "centerline": "#2f9e44"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 1285,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   1285
+  ],
+  "scale": 1.89728,
+  "source": "gripper_assembly_new.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.04288,
+  "dxf_layers": 23,
+  "entities": {
+   "LINE": 808,
+   "LWPOLYLINE": 13,
+   "POLYLINE": 440,
+   "CIRCLE": 92,
+   "ARC": 156
+  }
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_soft",
+  "variant": "white_soft",
+  "input": "inputs/white_soft/gripper_assembly_new.png",
+  "png": "inputs/white_soft/gripper_assembly_new.png",
+  "body_png": "gt/body/gripper_assembly_new.png",
+  "body_svg": "gt/body/gripper_assembly_new.svg",
+  "body_mask": "gt/masks/gripper_assembly_new_body.png",
+  "annotation_png": "gt/annotation/gripper_assembly_new.png",
+  "annotation_svg": "gt/annotation/gripper_assembly_new.svg",
+  "annotation_mask": "gt/masks/gripper_assembly_new_annotation.png",
+  "layers": {
+   "body": "gt/masks/gripper_assembly_new_body.png",
+   "annotation": "gt/masks/gripper_assembly_new_annotation.png"
+  },
+  "body_px": 56924,
+  "annotation_px": 33102,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 168,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#2b2b2b",
+   "annotation": "#c92a2a",
+   "centerline": "#37b24d"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 1285,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   1285
+  ],
+  "scale": 1.89728,
+  "source": "gripper_assembly_new.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.0422,
+  "dxf_layers": 23,
+  "entities": {
+   "LINE": 808,
+   "LWPOLYLINE": 13,
+   "POLYLINE": 440,
+   "CIRCLE": 92,
+   "ARC": 156
+  }
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_alt",
+  "variant": "white_alt",
+  "input": "inputs/white_alt/gripper_assembly_new.png",
+  "png": "inputs/white_alt/gripper_assembly_new.png",
+  "body_png": "gt/body/gripper_assembly_new.png",
+  "body_svg": "gt/body/gripper_assembly_new.svg",
+  "body_mask": "gt/masks/gripper_assembly_new_body.png",
+  "annotation_png": "gt/annotation/gripper_assembly_new.png",
+  "annotation_svg": "gt/annotation/gripper_assembly_new.svg",
+  "annotation_mask": "gt/masks/gripper_assembly_new_annotation.png",
+  "layers": {
+   "body": "gt/masks/gripper_assembly_new_body.png",
+   "annotation": "gt/masks/gripper_assembly_new_annotation.png"
+  },
+  "body_px": 56924,
+  "annotation_px": 33102,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 168,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#262626",
+   "annotation": "#e8590c",
+   "centerline": "#0ca678"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 1285,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   1285
+  ],
+  "scale": 1.89728,
+  "source": "gripper_assembly_new.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.04214,
+  "dxf_layers": 23,
+  "entities": {
+   "LINE": 808,
+   "LWPOLYLINE": 13,
+   "POLYLINE": 440,
+   "CIRCLE": 92,
+   "ARC": 156
+  }
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_alt2",
+  "variant": "white_alt2",
+  "input": "inputs/white_alt2/gripper_assembly_new.png",
+  "png": "inputs/white_alt2/gripper_assembly_new.png",
+  "body_png": "gt/body/gripper_assembly_new.png",
+  "body_svg": "gt/body/gripper_assembly_new.svg",
+  "body_mask": "gt/masks/gripper_assembly_new_body.png",
+  "annotation_png": "gt/annotation/gripper_assembly_new.png",
+  "annotation_svg": "gt/annotation/gripper_assembly_new.svg",
+  "annotation_mask": "gt/masks/gripper_assembly_new_annotation.png",
+  "layers": {
+   "body": "gt/masks/gripper_assembly_new_body.png",
+   "annotation": "gt/masks/gripper_assembly_new_annotation.png"
+  },
+  "body_px": 56924,
+  "annotation_px": 33102,
+  "annotation_source": "synthetic+native_centerline",
+  "native_annotation_entities": 168,
+  "colors": {
+   "bg": "#ffffff",
+   "body": "#1a1a1a",
+   "annotation": "#ff4d4f",
+   "centerline": "#51cf66"
+  },
+  "blur": 0.0,
+  "width": 1600,
+  "height": 1285,
+  "viewbox": [
+   0,
+   0,
+   1600,
+   1285
+  ],
+  "scale": 1.89728,
+  "source": "gripper_assembly_new.dxf",
+  "format": "dxf",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "ink_ratio": 0.04146,
+  "dxf_layers": 23,
+  "entities": {
+   "LINE": 808,
+   "LWPOLYLINE": 13,
+   "POLYLINE": 440,
+   "CIRCLE": 92,
+   "ARC": 156
+  }
+ }
+]

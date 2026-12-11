@@ -1,0 +1,926 @@
+[
+ {
+  "id": "drive_shaft",
+  "style": "white",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "drive_shaft",
+  "width": 1600,
+  "height": 464,
+  "preprocess_s": 0.155,
+  "inference_s": 7.124,
+  "end_to_end_s": 7.279,
+  "ttft_s": null,
+  "tokens_in": 2120,
+  "tokens_out": 2181,
+  "tokens_per_s": 306.14,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 2,
+   "density": {
+    "contours": 96,
+    "contours_per_mp": 129.3,
+    "dense": false,
+    "grid": [
+     2,
+     1
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     31,
+     1571,
+     412
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 2120,
+   "tokens_out": 2181,
+   "raw_chars": 6455,
+   "layer_split": {
+    "body_nodes": 2,
+    "annotation_nodes": 2,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 11389,
+   "pred_px": 15926,
+   "tp_px": 15091,
+   "fp_px": 835,
+   "fn_px": 491,
+   "recall": 0.956888225480727,
+   "precision": 0.947570011302273,
+   "f1": 0.9522063221143755,
+   "iou_tol": 0.9239417230698634
+  },
+  "annotation": {
+   "gt_px": 13214,
+   "pred_px": 16829,
+   "tp_px": 15460,
+   "fp_px": 1369,
+   "fn_px": 1577,
+   "recall": 0.8806568790676556,
+   "precision": 0.9186523263414345,
+   "f1": 0.8992534337422581,
+   "iou_tol": 0.8475707559372898
+  },
+  "combined": {
+   "recall": 0.9160862083094321,
+   "precision": 0.9328512715923488,
+   "f1": 0.92439273214913
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_blur",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "drive_shaft",
+  "width": 1600,
+  "height": 464,
+  "preprocess_s": 0.148,
+  "inference_s": 7.48,
+  "end_to_end_s": 7.628,
+  "ttft_s": null,
+  "tokens_in": 2120,
+  "tokens_out": 2293,
+  "tokens_per_s": 306.54,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 2,
+   "density": {
+    "contours": 66,
+    "contours_per_mp": 88.9,
+    "dense": false,
+    "grid": [
+     2,
+     1
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     30,
+     1571,
+     412
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 2120,
+   "tokens_out": 2293,
+   "raw_chars": 7332,
+   "layer_split": {
+    "body_nodes": 2,
+    "annotation_nodes": 2,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 11389,
+   "pred_px": 35126,
+   "tp_px": 29413,
+   "fp_px": 5713,
+   "fn_px": 82,
+   "recall": 0.9928000702432171,
+   "precision": 0.8373569435745601,
+   "f1": 0.908477279405975,
+   "iou_tol": 0.8377205264631756
+  },
+  "annotation": {
+   "gt_px": 13214,
+   "pred_px": 38624,
+   "tp_px": 29093,
+   "fp_px": 9531,
+   "fn_px": 1781,
+   "recall": 0.8652187074315121,
+   "precision": 0.7532363297431649,
+   "f1": 0.8053534372490558,
+   "iou_tol": 0.7257298031228785
+  },
+  "combined": {
+   "recall": 0.9240760468737196,
+   "precision": 0.7975419714678103,
+   "f1": 0.8561590600913948
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_bold",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "drive_shaft",
+  "width": 1600,
+  "height": 464,
+  "preprocess_s": 0.16,
+  "inference_s": 6.046,
+  "end_to_end_s": 6.206,
+  "ttft_s": null,
+  "tokens_in": 2120,
+  "tokens_out": 1851,
+  "tokens_per_s": 306.17,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 2,
+   "density": {
+    "contours": 96,
+    "contours_per_mp": 129.3,
+    "dense": false,
+    "grid": [
+     2,
+     1
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     31,
+     1571,
+     412
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 2120,
+   "tokens_out": 1851,
+   "raw_chars": 5911,
+   "layer_split": {
+    "body_nodes": 2,
+    "annotation_nodes": 2,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 11389,
+   "pred_px": 22869,
+   "tp_px": 19857,
+   "fp_px": 3012,
+   "fn_px": 837,
+   "recall": 0.9265080340679603,
+   "precision": 0.8682933228387774,
+   "f1": 0.8964565760348879,
+   "iou_tol": 0.8417872410391318
+  },
+  "annotation": {
+   "gt_px": 13214,
+   "pred_px": 17054,
+   "tp_px": 15782,
+   "fp_px": 1272,
+   "fn_px": 1296,
+   "recall": 0.9019222037233238,
+   "precision": 0.9254133927524334,
+   "f1": 0.9135168035429069,
+   "iou_tol": 0.8679555738379268
+  },
+  "combined": {
+   "recall": 0.9146931082520692,
+   "precision": 0.8958651205370766,
+   "f1": 0.9051812183104373
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_soft",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "drive_shaft",
+  "width": 1600,
+  "height": 464,
+  "preprocess_s": 0.145,
+  "inference_s": 7.788,
+  "end_to_end_s": 7.933,
+  "ttft_s": null,
+  "tokens_in": 2120,
+  "tokens_out": 2361,
+  "tokens_per_s": 303.16,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 2,
+   "density": {
+    "contours": 96,
+    "contours_per_mp": 129.3,
+    "dense": false,
+    "grid": [
+     2,
+     1
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     31,
+     1571,
+     412
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 2120,
+   "tokens_out": 2361,
+   "raw_chars": 7482,
+   "layer_split": {
+    "body_nodes": 2,
+    "annotation_nodes": 2,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 11389,
+   "pred_px": 15951,
+   "tp_px": 15334,
+   "fp_px": 617,
+   "fn_px": 233,
+   "recall": 0.9795416630081658,
+   "precision": 0.9613190395586484,
+   "f1": 0.9703448057301007,
+   "iou_tol": 0.9527541548552054
+  },
+  "annotation": {
+   "gt_px": 13214,
+   "pred_px": 16827,
+   "tp_px": 15555,
+   "fp_px": 1272,
+   "fn_px": 1446,
+   "recall": 0.8905706069320418,
+   "precision": 0.9244072027099305,
+   "f1": 0.9071734973246096,
+   "iou_tol": 0.8591709844559585
+  },
+  "combined": {
+   "recall": 0.9319429648447103,
+   "precision": 0.9426239643872882,
+   "f1": 0.9372530352540358
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_alt",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "drive_shaft",
+  "width": 1600,
+  "height": 464,
+  "preprocess_s": 0.153,
+  "inference_s": 7.242,
+  "end_to_end_s": 7.395,
+  "ttft_s": null,
+  "tokens_in": 2120,
+  "tokens_out": 2161,
+  "tokens_per_s": 298.39,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 2,
+   "density": {
+    "contours": 96,
+    "contours_per_mp": 129.3,
+    "dense": false,
+    "grid": [
+     2,
+     1
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     31,
+     1571,
+     412
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 2120,
+   "tokens_out": 2161,
+   "raw_chars": 6439,
+   "layer_split": {
+    "body_nodes": 2,
+    "annotation_nodes": 2,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 11389,
+   "pred_px": 16718,
+   "tp_px": 16066,
+   "fp_px": 652,
+   "fn_px": 245,
+   "recall": 0.9784880147510756,
+   "precision": 0.9610001196315349,
+   "f1": 0.9696652251323387,
+   "iou_tol": 0.9512447005109251
+  },
+  "annotation": {
+   "gt_px": 13214,
+   "pred_px": 16827,
+   "tp_px": 15436,
+   "fp_px": 1391,
+   "fn_px": 1600,
+   "recall": 0.8789163008929923,
+   "precision": 0.9173352350389256,
+   "f1": 0.8977149083309403,
+   "iou_tol": 0.8462843046561825
+  },
+  "combined": {
+   "recall": 0.9250594116200934,
+   "precision": 0.9388241685277963,
+   "f1": 0.9318909637952152
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "drive_shaft",
+  "style": "white_alt2",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "drive_shaft",
+  "width": 1600,
+  "height": 464,
+  "preprocess_s": 0.153,
+  "inference_s": 7.612,
+  "end_to_end_s": 7.765,
+  "ttft_s": null,
+  "tokens_in": 2120,
+  "tokens_out": 2279,
+  "tokens_per_s": 299.4,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 2,
+   "density": {
+    "contours": 96,
+    "contours_per_mp": 129.3,
+    "dense": false,
+    "grid": [
+     2,
+     1
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     31,
+     1571,
+     412
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 2120,
+   "tokens_out": 2279,
+   "raw_chars": 7241,
+   "layer_split": {
+    "body_nodes": 2,
+    "annotation_nodes": 2,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 11389,
+   "pred_px": 15874,
+   "tp_px": 15171,
+   "fp_px": 703,
+   "fn_px": 195,
+   "recall": 0.9828782158222846,
+   "precision": 0.9557137457477637,
+   "f1": 0.969105660065384,
+   "iou_tol": 0.9483937704729614
+  },
+  "annotation": {
+   "gt_px": 13214,
+   "pred_px": 16932,
+   "tp_px": 15563,
+   "fp_px": 1369,
+   "fn_px": 1581,
+   "recall": 0.880354169819888,
+   "precision": 0.9191471769430664,
+   "f1": 0.8993325304875122,
+   "iou_tol": 0.8490199089001484
+  },
+  "combined": {
+   "recall": 0.9277226911415226,
+   "precision": 0.937116233145114,
+   "f1": 0.9323958036304505
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "gripper_assembly_new",
+  "width": 1600,
+  "height": 1285,
+  "preprocess_s": 0.449,
+  "inference_s": 28.952,
+  "end_to_end_s": 29.401,
+  "ttft_s": null,
+  "tokens_in": 4240,
+  "tokens_out": 8267,
+  "tokens_per_s": 285.55,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 4,
+   "density": {
+    "contours": 822,
+    "contours_per_mp": 399.8,
+    "dense": true,
+    "grid": [
+     2,
+     2
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     23,
+     1584,
+     1250
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 4240,
+   "tokens_out": 8267,
+   "raw_chars": 28525,
+   "layer_split": {
+    "body_nodes": 4,
+    "annotation_nodes": 4,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 56924,
+   "pred_px": 73433,
+   "tp_px": 66714,
+   "fp_px": 6719,
+   "fn_px": 6447,
+   "recall": 0.8867437284800787,
+   "precision": 0.90850162733376,
+   "f1": 0.8974908279174474,
+   "iou_tol": 0.8539383181717328
+  },
+  "annotation": {
+   "gt_px": 33102,
+   "pred_px": 44378,
+   "tp_px": 40650,
+   "fp_px": 3728,
+   "fn_px": 2887,
+   "recall": 0.9127847259984291,
+   "precision": 0.9159944116454098,
+   "f1": 0.914386752166332,
+   "iou_tol": 0.8707427164546574
+  },
+  "combined": {
+   "recall": 0.9098042360164492,
+   "precision": 0.9305934862344779,
+   "f1": 0.9200814427763202
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_blur",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "gripper_assembly_new",
+  "width": 1600,
+  "height": 1285,
+  "preprocess_s": 0.408,
+  "inference_s": 23.599,
+  "end_to_end_s": 24.007,
+  "ttft_s": null,
+  "tokens_in": 4240,
+  "tokens_out": 6955,
+  "tokens_per_s": 294.71,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 4,
+   "density": {
+    "contours": 422,
+    "contours_per_mp": 205.3,
+    "dense": true,
+    "grid": [
+     2,
+     2
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     23,
+     1584,
+     1250
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 4240,
+   "tokens_out": 6955,
+   "raw_chars": 23851,
+   "layer_split": {
+    "body_nodes": 4,
+    "annotation_nodes": 4,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 56924,
+   "pred_px": 129148,
+   "tp_px": 106553,
+   "fp_px": 22595,
+   "fn_px": 3047,
+   "recall": 0.9464724896353032,
+   "precision": 0.8250456840214327,
+   "f1": 0.8815975520101409,
+   "iou_tol": 0.8147869927625211
+  },
+  "annotation": {
+   "gt_px": 33102,
+   "pred_px": 69822,
+   "tp_px": 57474,
+   "fp_px": 12348,
+   "fn_px": 4452,
+   "recall": 0.8655066159144462,
+   "precision": 0.8231502964681618,
+   "f1": 0.843797247695404,
+   "iou_tol": 0.787538097707182
+  },
+  "combined": {
+   "recall": 0.9449592778840536,
+   "precision": 0.8528874278742414,
+   "f1": 0.8965657476570009
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_bold",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "gripper_assembly_new",
+  "width": 1600,
+  "height": 1285,
+  "preprocess_s": 0.442,
+  "inference_s": 30.097,
+  "end_to_end_s": 30.538,
+  "ttft_s": null,
+  "tokens_in": 4240,
+  "tokens_out": 8695,
+  "tokens_per_s": 288.9,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 4,
+   "density": {
+    "contours": 829,
+    "contours_per_mp": 403.2,
+    "dense": true,
+    "grid": [
+     2,
+     2
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     23,
+     1584,
+     1250
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 4240,
+   "tokens_out": 8695,
+   "raw_chars": 30030,
+   "layer_split": {
+    "body_nodes": 4,
+    "annotation_nodes": 4,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 56924,
+   "pred_px": 85669,
+   "tp_px": 74754,
+   "fp_px": 10915,
+   "fn_px": 6359,
+   "recall": 0.8882896493570375,
+   "precision": 0.8725910189216636,
+   "f1": 0.8803703558035137,
+   "iou_tol": 0.8279036403849602
+  },
+  "annotation": {
+   "gt_px": 33102,
+   "pred_px": 44799,
+   "tp_px": 40793,
+   "fp_px": 4006,
+   "fn_px": 2698,
+   "recall": 0.9184943507945139,
+   "precision": 0.9105783611241323,
+   "f1": 0.914519226270587,
+   "iou_tol": 0.8696303210625596
+  },
+  "combined": {
+   "recall": 0.9161044227310736,
+   "precision": 0.9188044472252972,
+   "f1": 0.9174524484674684
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_soft",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "gripper_assembly_new",
+  "width": 1600,
+  "height": 1285,
+  "preprocess_s": 0.439,
+  "inference_s": 30.807,
+  "end_to_end_s": 31.246,
+  "ttft_s": null,
+  "tokens_in": 4240,
+  "tokens_out": 8727,
+  "tokens_per_s": 283.28,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 4,
+   "density": {
+    "contours": 823,
+    "contours_per_mp": 400.3,
+    "dense": true,
+    "grid": [
+     2,
+     2
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     23,
+     1584,
+     1250
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 4240,
+   "tokens_out": 8727,
+   "raw_chars": 30106,
+   "layer_split": {
+    "body_nodes": 4,
+    "annotation_nodes": 4,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 56924,
+   "pred_px": 77288,
+   "tp_px": 65721,
+   "fp_px": 11567,
+   "fn_px": 7017,
+   "recall": 0.8767303773452323,
+   "precision": 0.8503389918227927,
+   "f1": 0.8633330409088283,
+   "iou_tol": 0.8012533955040319
+  },
+  "annotation": {
+   "gt_px": 33102,
+   "pred_px": 45744,
+   "tp_px": 41476,
+   "fp_px": 4268,
+   "fn_px": 2660,
+   "recall": 0.919642317684732,
+   "precision": 0.9066981462049668,
+   "f1": 0.9131243610958456,
+   "iou_tol": 0.867619520770436
+  },
+  "combined": {
+   "recall": 0.9081890972405182,
+   "precision": 0.9032748777903121,
+   "f1": 0.9057253217596679
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_alt",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "gripper_assembly_new",
+  "width": 1600,
+  "height": 1285,
+  "preprocess_s": 0.446,
+  "inference_s": 31.874,
+  "end_to_end_s": 32.319,
+  "ttft_s": null,
+  "tokens_in": 4240,
+  "tokens_out": 8989,
+  "tokens_per_s": 282.02,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 4,
+   "density": {
+    "contours": 824,
+    "contours_per_mp": 400.8,
+    "dense": true,
+    "grid": [
+     2,
+     2
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     23,
+     1584,
+     1250
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 4240,
+   "tokens_out": 8989,
+   "raw_chars": 30943,
+   "layer_split": {
+    "body_nodes": 4,
+    "annotation_nodes": 4,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 56924,
+   "pred_px": 83553,
+   "tp_px": 71188,
+   "fp_px": 12365,
+   "fn_px": 3780,
+   "recall": 0.9335956714215445,
+   "precision": 0.8520101013727813,
+   "f1": 0.8909390356688567,
+   "iou_tol": 0.8374838943469157
+  },
+  "annotation": {
+   "gt_px": 33102,
+   "pred_px": 44011,
+   "tp_px": 41191,
+   "fp_px": 2820,
+   "fn_px": 2905,
+   "recall": 0.9122409522083258,
+   "precision": 0.935925109631683,
+   "f1": 0.9239312752622103,
+   "iou_tol": 0.888307938427922
+  },
+  "combined": {
+   "recall": 0.9385903618598151,
+   "precision": 0.9072785328311773,
+   "f1": 0.9226688730568946
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ },
+ {
+  "id": "gripper_assembly_new",
+  "style": "white_alt2",
+  "method": "unlimited_svg",
+  "error": null,
+  "image_id": "gripper_assembly_new",
+  "width": 1600,
+  "height": 1285,
+  "preprocess_s": 0.397,
+  "inference_s": 29.206,
+  "end_to_end_s": 29.602,
+  "ttft_s": null,
+  "tokens_in": 4240,
+  "tokens_out": 8149,
+  "tokens_per_s": 279.02,
+  "vram_peak_gb": 20.7,
+  "params_b": 6.7,
+  "extra": {
+   "tiles": 4,
+   "density": {
+    "contours": 833,
+    "contours_per_mp": 405.2,
+    "dense": true,
+    "grid": [
+     2,
+     2
+    ],
+    "skipped": 0,
+    "bbox": [
+     0,
+     23,
+     1584,
+     1250
+    ]
+   },
+   "tile_fail": [],
+   "tokens_in": 4240,
+   "tokens_out": 8149,
+   "raw_chars": 28068,
+   "layer_split": {
+    "body_nodes": 4,
+    "annotation_nodes": 4,
+    "css_rules": 0
+   },
+   "finish": "see raw",
+   "hardware": "RTX 3090 24GB, vLLM 0.33.0 bf16"
+  },
+  "body": {
+   "gt_px": 56924,
+   "pred_px": 78301,
+   "tp_px": 68484,
+   "fp_px": 9817,
+   "fn_px": 6003,
+   "recall": 0.8945436019956433,
+   "precision": 0.8746248451488486,
+   "f1": 0.8844720926796331,
+   "iou_tol": 0.8295791185944048
+  },
+  "annotation": {
+   "gt_px": 33102,
+   "pred_px": 46438,
+   "tp_px": 41792,
+   "fp_px": 4646,
+   "fn_px": 2971,
+   "recall": 0.910247114977947,
+   "precision": 0.8999526250053835,
+   "f1": 0.9050705979391247,
+   "iou_tol": 0.8564671741916032
+  },
+  "combined": {
+   "recall": 0.9147069267689206,
+   "precision": 0.9025540373084057,
+   "f1": 0.908589845959102
+  },
+  "gpu_used_baseline_gb": 20.2646484375,
+  "gpu_used_peak_gb": 20.48046875
+ }
+]

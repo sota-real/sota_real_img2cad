@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, cite the repository and the upstream datasets/tools."
+title: "sota_real_img2cad: CAD drawing screenshot to editable vector benchmark"
+authors:
+  - family-names: "hrzn"
+    given-names: "hrzn"
+year: 2026
+version: "0.1.0"
+license: MIT
+references:
+  - type: dataset
+    title: "AutoCAD Mechanical 2023 Sample Files"
+    authors:
+      - name: "Autodesk"
+    url: "https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/5FT67coP41xn6vjfEgyGQo.html"
+  - type: software
+    title: "VTracer"
+    authors:
+      - name: "Vision Cortex"
+    url: "https://github.com/visioncortex/vtracer"
+  - type: software
+    title: "Unlimited-SVG"
+    authors:
+      - name: "Baidu"
+    url: "https://www.modelscope.cn/models/baidu/Unlimited-SVG"

@@ -1,0 +1,46 @@
+{
+ "bottom_plate": {
+  "file": "bottom_plate.dwg",
+  "title": "Bottom plate（底板）",
+  "url": "https://download.autodesk.com/us/support/autocad-mechanical-2020-sample-files/bottom_plate.dwg",
+  "dwg": "data/raw/dwg/bottom_plate.dwg",
+  "dwg_bytes": 91738,
+  "sha256": "c961fab25e3b6c59",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "dxf": "data/raw/dxf/bottom_plate.dxf",
+  "dxf_bytes": 348859
+ },
+ "drive_shaft": {
+  "file": "drive_shaft.dwg",
+  "title": "Drive shaft（传动轴）",
+  "url": "https://download.autodesk.com/us/support/autocad-mechanical-2020-sample-files/drive_shaft.dwg",
+  "dwg": "data/raw/dwg/drive_shaft.dwg",
+  "dwg_bytes": 169807,
+  "sha256": "6dc20ba757866f71",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "dxf": "data/raw/dxf/drive_shaft.dxf",
+  "dxf_bytes": 837649
+ },
+ "gear_pump_subassy": {
+  "file": "gear_pump_subassy.dwg",
+  "title": "Gear pump subassembly（齿轮泵子装配）",
+  "url": "https://download.autodesk.com/us/support/autocad-mechanical-2020-sample-files/gear_pump_subassy.dwg",
+  "dwg": "data/raw/dwg/gear_pump_subassy.dwg",
+  "dwg_bytes": 298244,
+  "sha256": "568998989a8deab1",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "dxf": "data/raw/dxf/gear_pump_subassy.dxf",
+  "dxf_bytes": 1648883
+ },
+ "gripper_assembly_new": {
+  "file": "gripper_assembly_new.dwg",
+  "title": "Gripper assembly（夹爪装配）",
+  "url": "https://download.autodesk.com/us/support/autocad-mechanical-2020-sample-files/gripper_assembly_new.dwg",
+  "dwg": "data/raw/dwg/gripper_assembly_new.dwg",
+  "dwg_bytes": 676935,
+  "sha256": "e433efd3dd7ed964",
+  "license": "Autodesk 公开示例图纸（仅本地评测，不随仓库分发）",
+  "dxf": "data/raw/dxf/gripper_assembly_new.dxf",
+  "dxf_bytes": 3754046
+ }
+}
