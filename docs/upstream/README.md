@@ -18,7 +18,7 @@
 
 - 工件本体清洗：`src/module_cad/utils/clean.py`
 - 图纸解析 / 转换：`src/module_cad/service/convert.py`
-- 本仓库移植版本：`src/sota_real_img2cad/methods/local_clean.py`
+- 本仓库移植版本：`methods/local_clean/adapter.py`
 
 ## 数据许可
 

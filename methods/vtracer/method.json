@@ -1,0 +1,9 @@
+{
+  "name": "vtracer",
+  "display_name": "VTracer",
+  "stage": "main",
+  "status": "leaderboard",
+  "license": "项目代码 MIT；VTracer 为 MIT/Apache 双许可（见 paper/README.md）",
+  "paper": "paper/README.md",
+  "adapter": "adapter.py"
+}

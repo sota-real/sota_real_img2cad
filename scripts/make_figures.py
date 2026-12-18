@@ -10,7 +10,7 @@ import argparse
 
 from PIL import Image, ImageDraw
 
-from sota_real_img2cad.paths import DATA_DIR, DOCS_FIGURES, OUTPUT_DIR
+from sota_real_img2cad.paths import DATA_DIR, DOCS_FIGURES, method_outputs_dir
 from sota_real_img2cad.svgtools import render
 
 IDS = ["bottom_plate", "drive_shaft", "gear_pump_subassy", "gripper_assembly_new"]
@@ -36,7 +36,7 @@ def _row(items: list[tuple[str, Image.Image]], height: int = 420, pad: int = 8) 
 
 
 def _load_method(method: str, style: str, image_id: str) -> Image.Image | None:
-    p = OUTPUT_DIR / method / "svg" / style / f"{image_id}.svg"
+    p = method_outputs_dir(method) / "svg" / style / f"{image_id}.svg"
     if not p.is_file():
         return None
     shot = DATA_DIR / "screenshots" / style / f"{image_id}.png"

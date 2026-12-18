@@ -20,4 +20,4 @@
 ## 内部参考
 
 - `sota_real_img2cad参考传统流程`：工件本体清洗流程（`module_cad/utils/clean.py`）。
-  本仓库的 `methods/local_clean.py` 为其算法移植。
+  本仓库的 `methods/local_clean/adapter.py` 为其算法移植。

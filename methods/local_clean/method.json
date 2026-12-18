@@ -1,0 +1,9 @@
+{
+  "name": "local_clean",
+  "display_name": "Local 清洗管线",
+  "stage": "main",
+  "status": "leaderboard",
+  "license": "项目代码 MIT；算法移植自内部参考工程（见 paper/README.md）",
+  "paper": "paper/README.md",
+  "adapter": "adapter.py"
+}

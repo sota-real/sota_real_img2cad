@@ -1,15 +1,18 @@
 from __future__ import annotations
 
+import importlib.util
 import json
+import shutil
 
 import numpy as np
+import pytest
 
+from sota_real_img2cad.base import load_image
 from sota_real_img2cad.eval.runner import load_manifest
-from sota_real_img2cad.methods._layers import split_layers
-from sota_real_img2cad.methods.base import load_image
-from sota_real_img2cad.methods.local_clean import run as local_run
+from sota_real_img2cad.layers import split_layers
 from sota_real_img2cad.metrics.raster import mask_metrics
 from sota_real_img2cad.paths import SCREENSHOT_DIR
+from sota_real_img2cad.registry import load_adapter
 from sota_real_img2cad.svgtools import canonicalize_svg, rebase, split_svg_layers
 
 STYLES = {"white", "white_blur", "white_bold", "white_soft", "white_alt", "white_alt2"}
@@ -100,8 +103,13 @@ def test_canonicalize_svg_colors():
     assert "#d62728" in ann and "#2ca02c" in ann
 
 
+def _has_jpg_dwg() -> bool:
+    return importlib.util.find_spec("jpg_dwg") is not None or bool(shutil.which("jpg-dwg"))
+
+
+@pytest.mark.skipif(not _has_jpg_dwg(), reason="需要 pip 安装 jpg-dwg（git+https://github.com/Nisanth-sr/image-dwg）")
 def test_jpg_dwg_outputs_two_layers():
-    from sota_real_img2cad.methods.jpg_dwg import run as jpg_run
+    jpg_run = load_adapter("jpg_dwg").run
 
     entry = next(e for e in load_manifest() if e["id"] == "drive_shaft" and e["style"] == "white")
     png, w, h = load_image(SCREENSHOT_DIR / entry["input"])
@@ -141,6 +149,7 @@ def test_canonicalize_svg_recolors_defs_pattern():
 
 
 def test_local_clean_returns_two_svg_layers():
+    local_run = load_adapter("local_clean").run
     entry = next(e for e in load_manifest() if e["id"] == "drive_shaft" and e["style"] == "white")
     png, w, h = load_image(SCREENSHOT_DIR / entry["input"])
     res = local_run(png, w, h, image_id=entry["id"], style=entry["style"], repeats=1)

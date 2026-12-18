@@ -1,0 +1,8 @@
+{
+  "name": "vfig",
+  "display_name": "VFig-4B（已移除）",
+  "stage": "main",
+  "status": "appendix",
+  "license": "项目代码 MIT；VFig-4B 权重 CC-BY-4.0（已移除，见 README.md）",
+  "adapter": "adapter.py"
+}

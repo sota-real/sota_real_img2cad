@@ -41,7 +41,7 @@ cp .env.example .env        # 首次
 - 显存：RTX 3090 24 GB，`GPU_MEM_UTIL=0.8` 时整卡约 20.6 GB。
 - **沙箱限制**：宿主机 Shell 访问 `127.0.0.1:10000` 会被沙箱拦截；
   推理统一走 `docker exec -i unlimited-svg-server python3 - <jobs.json>`，
-  客户端脚本为 `scripts/unlimited_svg_client.py`。
+  客户端脚本为 `methods/unlimited_svg/scripts/unlimited_svg_client.py`。
 - 输入写到部署目录 `inputs/sota_real_img2cad/`；输出到容器 `/outputs/sota_real_img2cad/<batch>/`，
   映射到宿主机输出目录（可用 `SOTA_REAL_IMG2CAD_SVG_OUTPUT` 覆盖）。
 
@@ -68,7 +68,7 @@ PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main report
 ## 5 显存 / 并发
 
 - Unlimited-SVG 常驻约 20.6 GB；跑其他 GPU 方案前先 `./ctl.sh stop`。
-- 服务方案逐张推理会排队；`scripts/unlimited_svg_client.py` 已支持 batch + repeats。
+- 服务方案逐张推理会排队；`methods/unlimited_svg/scripts/unlimited_svg_client.py` 已支持 batch + repeats。
 - `eval/vram.py` 用 `nvidia-smi` 采整卡占用，不区分进程。
 
 ## 6 字体

@@ -47,15 +47,17 @@ data/screenshots/
 ## 4 产物路径
 
 ```
-outputs/<method>/
-├── metrics.json                      # 本方案 12 条的逐条指标
-└── svg/<style>/<id>_body.{svg,png}   # 工件本体输出
-                 <id>_annotation.{svg,png}  # 标注输出
-docs/methods/<method>/
-├── README.md                         # 方法报告
-├── paper/                            # 论文 / 上游链接
-├── results/metrics.json              # 指标归档
-└── data/README.md                    # 输入与产物说明
+methods/<method>/
+├── method.json                        # name / display_name / status / license / ...
+├── adapter.py                         # 导出 NAME / METHOD / run
+├── README.md                          # 方法报告
+├── paper/                             # 论文 / 上游链接
+├── results/metrics.json               # 指标归档（入库）
+├── data/README.md                     # 输入与产物说明
+└── outputs/                           # 运行产物（不入库）
+    ├── metrics.json                   # 本方案 12 条的逐条指标
+    └── svg/<style>/<id>_body.{svg,png}   # 工件本体输出
+                     <id>_annotation.{svg,png}  # 标注输出
 docs/metrics/raw/summary.json         # 跨方案汇总
 docs/figures/                         # 原始数据一行 / 真值矩阵 / 四种成果矩阵
 ```
@@ -77,11 +79,11 @@ docs/figures/                         # 原始数据一行 / 真值矩阵 / 四�
 
 ## 6 新增方案的最小要求
 
-1. 适配器 `src/sota_real_img2cad/methods/<name>.py`，返回 `ExtractionResult(svg_body=..., svg_annotation=...)`；
+1. 建方案文件夹 `methods/<name>/`：`method.json` + `adapter.py`（导出 `NAME` / `METHOD` / `run`，按路径加载需用绝对 import），`run` 返回 `ExtractionResult(svg_body=..., svg_annotation=...)`；
 2. 两张 SVG 都满足 §2 的像素坐标；
-3. 像素域分层用 `methods/_layers.py::split_layers`；生成式先出完整 SVG，再用
+3. 像素域分层用 `sota_real_img2cad.layers::split_layers`；生成式先出完整 SVG，再用
    `svgtools.split_svg_layers` 按元素有效 `fill / stroke` 颜色拆层（文字 / 虚线归标注）；
 4. 两张 SVG 保存前经过 `svgtools.canonicalize_svg`（白底 + 黑本体 + 红标注 + 绿辅助线）；
-5. 建 `docs/methods/<name>/` 四件套，写清分层先验 / 输入输出 / 计时口径 / 失败模式 / 许可；
-6. 跑全 12 条，`outputs/<name>/metrics.json` 归档到 `docs/methods/<name>/results/metrics.json`；
+5. 补齐 `README.md` + `paper/` + `results/` + `data/README.md` 四件套，写清分层先验 / 输入输出 / 计时口径 / 失败模式 / 许可；
+6. 跑全 12 条，`methods/<name>/outputs/metrics.json` 经 `report` 归档到 `methods/<name>/results/metrics.json`；
 7. 更新根 `README.md` 榜单与 `docs/metrics/raw/summary.json`。

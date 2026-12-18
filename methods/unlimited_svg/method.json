@@ -1,0 +1,9 @@
+{
+  "name": "unlimited_svg",
+  "display_name": "Unlimited-SVG",
+  "stage": "main",
+  "status": "leaderboard",
+  "license": "项目代码 MIT；模型权重许可以 ModelScope 模型卡为准（见 paper/README.md）",
+  "paper": "paper/README.md",
+  "adapter": "adapter.py"
+}

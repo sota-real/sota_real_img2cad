@@ -130,19 +130,20 @@ sota_real_img2cad/
 ├── docs/
 │   ├── overview.md           # 本页
 │   ├── io_contract.md        # 输入 / 输出 / 坐标系 / manifest / 指标字段
-│   ├── methods/<name>/       # README.md + paper/ + results/ + data/
 │   ├── appendix/             # 未进主榜 / 未实测
 │   ├── upstream/             # 上游链接 / 本地参考工程
 │   ├── figures/              # 原始数据一行 + 真值矩阵 + 四种成果矩阵
 │   └── metrics/raw/          # summary.json
+├── methods/<name>/           # 方案自包含：method.json + adapter.py + README.md + paper/ + results/ + data/
 ├── data/raw/  data/screenshots/
 ├── src/sota_real_img2cad/
 ├── tests/
 ├── scripts/
-└── outputs/  weights/  third_party/   # 不入库
+└── weights/  third_party/    # 不入库（方案产物在各 methods/<name>/outputs/）
 ```
 
-每个方案文件夹固定 `README.md + paper/ + results/ + data/` 四部分。
+每个方案文件夹固定 `method.json + adapter.py + README.md + paper/ + results/ + data/`；
+`outputs/`、`weights/` 为运行产物 / 权重目录（不入库）。
 
 ## 7 复现
 
@@ -165,7 +166,7 @@ PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main report
 |---|---|
 | 当前哪个方案最好、分风格指标 | [../README.md](../README.md) |
 | 输入 / 输出 / manifest / 指标字段 | [io_contract.md](io_contract.md) |
-| 某个方案的做法、实测、局限 | [methods/](methods/) |
+| 某个方案的做法、实测、局限 | [../methods/](../methods/) |
 | 未进主榜 / 未实测方案 | [appendix/](appendix/) |
 | 上游链接与参考工程 | [upstream/](upstream/) |
 
@@ -179,7 +180,7 @@ PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main report
 5. **Unlimited-SVG**：单次生成在密集装配图（`gripper_assembly_new`）上会在 `<defs>` hatch 图元里
    自回归死循环；现按「内容框去空白 + 轮廓密度 + 核心 ≤900 px」自适应拆 2 / 4 块分别生成、
    核心区外扩拼回并归一化线宽，12/12 完整；宽图 6.0–7.8 s、密图 23.6–31.9 s，平均 18.15 s/张。
-6. **VFig-4B**：已从测试与主榜移除，只保留历史结论与原因（`docs/methods/vfig/`）。
+6. **VFig-4B**：已从测试与主榜移除，只保留历史结论与原因（`methods/vfig/`）。
 7. **jpg-dwg**：为 P&ID 扫描件设计，DXF 输出断裂 / 抖动明显，仓库未声明 license。
 8. **DWG 许可**：Autodesk 示例文件可公开下载；仓库仅内置用于报告的最小评测集，商用请确认条款。
 

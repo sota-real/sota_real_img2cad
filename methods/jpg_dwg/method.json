@@ -1,0 +1,9 @@
+{
+  "name": "jpg_dwg",
+  "display_name": "jpg-dwg（图片→DXF）",
+  "stage": "main",
+  "status": "leaderboard",
+  "license": "项目代码 MIT；上游 jpg-dwg 仓库未声明 license（见 paper/README.md）",
+  "paper": "paper/README.md",
+  "adapter": "adapter.py"
+}

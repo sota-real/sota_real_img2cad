@@ -205,7 +205,7 @@
 > 2D DXF `LINE` 的开源方案，因此作为 CAD-native 代表（预期精度低，不当作最优）。
 
 **像素域分层**：油墨判定都用 Otsu。VTracer 仍用**饱和度**一维三均值聚类
-（`_layers.saturation_threshold`）；Local 用**背景相对色度** `‖d−mean(d)‖/‖d‖`
+（`layers.saturation_threshold`）；Local 用**背景相对色度** `‖d−mean(d)‖/‖d‖`
 （`d = bg − p`），混色 / 模糊只等比缩放 `d`、不改变比值，因此阈值与清晰度、标注不透明度无关。
 标注内部再按暖 / 冷通道差分（`d_B+d_G−2·d_R`）分成尺寸线（红 / 橙）与中心线（绿 / 青），
 不写死色相区间。两种方案都不使用固定 RGB 常量，换主题只需保持「本体中性、标注两色」先验。
@@ -220,11 +220,11 @@
 
 单方案细节（每个文件夹 `README.md` + `paper/` + `results/` + `data/`）：
 
-- [VTracer](docs/methods/vtracer/)
-- [Local 清洗管线](docs/methods/local_clean/)
-- [jpg-dwg（图片→DXF）](docs/methods/jpg_dwg/)
-- [Unlimited-SVG](docs/methods/unlimited_svg/)
-- [VFig-4B（已移除，仅保留结论）](docs/methods/vfig/)
+- [VTracer](methods/vtracer/)
+- [Local 清洗管线](methods/local_clean/)
+- [jpg-dwg（图片→DXF）](methods/jpg_dwg/)
+- [Unlimited-SVG](methods/unlimited_svg/)
+- [VFig-4B（已移除，仅保留结论）](methods/vfig/)
 
 ## 5 复现
 
@@ -258,16 +258,20 @@ PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main report
 |---|---|
 | `src/sota_real_img2cad/data/dxf.py` | DXF 解析、原生图层语义归类、两图层拆分、6 种白底主题渲染 |
 | `src/sota_real_img2cad/data/sources.py` | 公开图纸清单、`SCHEMES` 白底配色、`KEEP_IDS` |
-| `src/sota_real_img2cad/methods/_layers.py` | 像素域自适应分层（Otsu 油墨 + 饱和度三均值 + 红/绿色相） |
+| `src/sota_real_img2cad/base.py` | 公共 `MethodSpec` 与 `load_image` |
+| `src/sota_real_img2cad/registry.py` | 方案发现 / `method.json` 校验 / 适配器按路径加载 |
+| `src/sota_real_img2cad/paths.py` | 统一路径解析（环境变量覆盖） |
+| `src/sota_real_img2cad/layers.py` | 像素域自适应分层（Otsu 油墨 + 饱和度三均值 + 红/绿色相） |
 | `src/sota_real_img2cad/svgtools.py` | SVG 解析 / 渲染 / `split_svg_layers` / `canonicalize_svg` |
-| `src/sota_real_img2cad/methods/vtracer.py` | VTracer 两图层方案 |
-| `src/sota_real_img2cad/methods/local_clean.py` | Local 清洗两图层方案 |
-| `src/sota_real_img2cad/methods/jpg_dwg.py` | jpg-dwg：截图 → DXF → 两图层 SVG |
-| `src/sota_real_img2cad/methods/unlimited_svg.py` | Unlimited-SVG：自适应拆图（密度 + 分辨率）/ 去空白 / 拼图 / 线宽归一化 / 拆层（vLLM 服务） |
+| `methods/<name>/` | 方案自包含目录：`method.json` + `adapter.py` + `README.md` + `paper/` + `results/` + `data/`（`outputs/`、`weights/` 不入库） |
+| `methods/vtracer/adapter.py` | VTracer 两图层方案 |
+| `methods/local_clean/adapter.py` | Local 清洗两图层方案 |
+| `methods/jpg_dwg/adapter.py` | jpg-dwg：截图 → DXF → 两图层 SVG |
+| `methods/unlimited_svg/adapter.py` | Unlimited-SVG：自适应拆图（密度 + 分辨率）/ 去空白 / 拼图 / 线宽归一化 / 拆层（vLLM 服务）；客户端脚本在 `methods/unlimited_svg/scripts/` |
+| `methods/vfig/` | VFig-4B 已移除，仅留历史记录（appendix） |
 | `src/sota_real_img2cad/eval/runner.py` | 两图层指标（body / annotation）+ 输出规范化 |
-| `src/sota_real_img2cad/cli/main.py` | `build / run / report` |
+| `src/sota_real_img2cad/cli/main.py` | `build / run / report / info` |
 | `data/screenshots/` | `inputs/<style>/` + `gt/{body,annotation,masks}/` + `manifest.json` |
-| `docs/methods/<name>/` | 方案报告 + `paper/` + `results/` + `data/` |
 | `docs/figures/` | 2 张原图 + 真值矩阵 + GT/四方案对比矩阵 |
 | `docs/metrics/raw/summary.json` | 跨方案汇总指标 |
 
@@ -275,6 +279,7 @@ PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main report
 
 | 日期 | 变更 |
 |---|---|
+| 2026-12-18 | **目录重构为方案自包含布局**：各方案迁到根级 `methods/<name>/`（`method.json` + `adapter.py` + `README.md` + `paper/` + `results/` + `data/`），`layers.py` / `base.py` / `registry.py` 归公共层，产物改写到 `methods/<name>/outputs/`；仅移动文件与适配路径，指标数字不变。遗留 `temp/`、`todo/`、`.workbuddy/` 待后续清理 |
 | 2026-12-11 | **Unlimited-SVG 自适应拆图**：按内容框去空白 + 轮廓密度/分辨率自适应拆 2 / 4 块生成，核心区外扩拼回并归一化线宽。body **0.7764→0.9137**、ann **0.8488→0.8948**，平均 **27.59→18.15 s/张**，12/12 完整 |
 | 2026-12-10 | **Local 矢量与分层鲁棒性修复**：矢量化从「逐轮廓描边」改为「even-odd 填充 + 细描边」，消除细线被描成内外两条平行线的双线问题，文字 / 箭头恢复实心；分层从 HSV 饱和度硬阈值改为与 alpha 无关的**背景相对色度**，暖 / 冷标注拆分改用归一化通道差；本体与标注由同一次 `ink_split` 互补产生。12 张重跑：Local body **0.9718→0.9978**、ann **0.9928→0.9995**，模糊变体 body 0.862→0.997 |
 | 2026-12-08 | **任务与数据重构**：任务定为「1 张 CAD 截图 → 本体 / 标注 2 张图」；数据收敛为 2 套公开图纸 × 6 种白底变体 = 12 张；标注改为原生中心线 + 合成尺寸；新增 `jpg-dwg` 基线，移除 VFig-4B；修复 Unlimited-SVG 拆层与 16384 token 解码 |

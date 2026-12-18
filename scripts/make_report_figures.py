@@ -180,7 +180,7 @@ def main() -> None:
         return SHOTS / by_key[(sid, STYLE)][f"{layer}_png"]
 
     def pred(method: str, layer: str, sid: str) -> Path:
-        return ROOT / "outputs" / method / "svg" / STYLE / f"{sid}_{layer}.png"
+        return ROOT / "methods" / method / "outputs" / "svg" / STYLE / f"{sid}_{layer}.png"
 
     # 1) 原始截图：只保留两套，一行排开
     compose(OUT / "data_row.png",

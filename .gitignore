@@ -225,10 +225,10 @@ __marimo__/
 # ===== 本项目特定 =====
 # 数据：最小评测集（DWG/DXF 源文件 + 12 张输入 + 8 张真值）随仓库提交
 
-# 运行产物：保留生成的图片（各方案渲染结果），其余产物仍忽略
-outputs/**
-!outputs/**/
-!outputs/**/*.png
+# 运行产物：方案产物写入 methods/<name>/outputs/（已跟踪的历史 PNG 仍保留在库中）
+outputs/
+methods/*/outputs/
+methods/*/weights/
 weights/
 third_party/
 
@@ -242,3 +242,5 @@ temp/
 
 # macOS
 .DS_Store
+
+todo

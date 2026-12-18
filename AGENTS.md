@@ -20,7 +20,7 @@
 5. **比较前必须先对齐**：两个 SVG 都 `viewBox="0 0 W H"`，渲染后与 GT mask 逐像素比；容差 2 px。
 6. **数据合规**：只用公开可下载图纸；`data/raw/SOURCES.json` 记录 URL / SHA256 / 许可。
 7. **不破坏已验证结论**：改代码后跑 `pytest tests -q`、`run vtracer`、`report`，确认数字没漂。
-8. **不擅自改历史证据**：`docs/methods/*/results/metrics.json` 与根 README 的数字要一致；
+8. **不擅自改历史证据**：`methods/*/results/metrics.json` 与根 README 的数字要一致；
    重跑后在 README §变更记录写一行。
 
 ---
@@ -32,24 +32,28 @@
 | `README.md` | **汇总报告（主文档）**：两图层榜单、分风格指标、带图对比 |
 | `docs/overview.md` | **项目概况**：任务定义 / 数据生成 / 6 种变体 / 评测口径 / 复现 |
 | `docs/io_contract.md` | **契约**：输入 / 两张输出 / 坐标 / manifest / 指标字段 |
-| `docs/methods/<name>/` | 每个方案一个文件夹：`README.md` + `paper/` + `results/` + `data/` |
+| `methods/<name>/` | 每个方案一个自包含文件夹：`method.json` + `adapter.py` + `README.md` + `paper/` + `results/` + `data/`（`outputs/`、`weights/` 不入库） |
 | `docs/appendix/` | 未进主榜 / 未实测方案 |
 | `docs/upstream/` | 上游链接 / 本地参考工程 |
 | `docs/figures/` | 原始数据一行 + 真值矩阵 + 四种成果矩阵 |
 | `docs/metrics/raw/` | 跨方案汇总指标 `summary.json` |
 | `src/.../data/dxf.py` | DXF 解析、原生图层语义归类、两图层拆分、6 种白底主题渲染 |
 | `src/.../data/sources.py` | 公开图纸清单、`SCHEMES` 白底配色 |
-| `src/.../methods/_layers.py` | 中性 / 彩色分层（饱和度）+ 标注红 / 绿色相拆分 |
-| `src/.../methods/vtracer.py` | VTracer 两图层方案 |
-| `src/.../methods/local_clean.py` | Local 清洗两图层方案 |
-| `src/.../methods/jpg_dwg.py` | jpg-dwg：图片 → DXF → 两图层 SVG |
-| `src/.../methods/unlimited_svg.py` | Unlimited-SVG 两图层方案（vLLM） |
+| `src/.../layers.py` | 中性 / 彩色分层（饱和度）+ 标注红 / 绿色相拆分 |
+| `src/.../base.py` | 公共 `MethodSpec` 与 `load_image` |
+| `src/.../registry.py` | 方案发现 / `method.json` 校验 / 适配器按路径加载 |
+| `src/.../paths.py` | 统一路径解析（环境变量覆盖） |
+| `methods/vtracer/adapter.py` | VTracer 两图层方案 |
+| `methods/local_clean/adapter.py` | Local 清洗两图层方案 |
+| `methods/jpg_dwg/adapter.py` | jpg-dwg：图片 → DXF → 两图层 SVG |
+| `methods/unlimited_svg/adapter.py` | Unlimited-SVG 两图层方案（vLLM）；客户端脚本在 `methods/unlimited_svg/scripts/` |
+| `methods/vfig/` | VFig-4B（已移除，appendix，仅留历史记录） |
 | `src/.../eval/runner.py` | 两图层指标（body / annotation） |
-| `src/.../cli/main.py` | `build / run / report` |
+| `src/.../cli/main.py` | `build / run / report / info` |
 | `scripts/fetch_public_dwg.py` | 公开 DWG → DXF → 12 张两图层数据（`KEEP_IDS` 过滤 2 套） |
 | `scripts/make_report_figures.py` | 生成 `docs/figures/` 紧凑矩阵图 |
 | `data/screenshots/` | `inputs/<style>/` + `gt/{body,annotation,masks}/` + `manifest.json` |
-| `outputs/` `weights/` `third_party/` | 运行产物 / 权重 / 第三方源码（不入库） |
+| `methods/<name>/outputs/` `methods/<name>/weights/` `weights/` `third_party/` | 运行产物 / 权重 / 第三方源码（不入库，`weights/` 为共享权重） |
 
 ---
 
@@ -64,21 +68,23 @@ python - <<'PY'
 import json; m=json.load(open('data/screenshots/manifest.json')); print(len(m))
 PY
 
-# 2) 写适配器 src/sota_real_img2cad/methods/<name>.py
-#    - 输入 png bytes / width / height
-#    - 返回 ExtractionResult(svg_body=..., svg_annotation=...)
-#    - 像素域分层复用 methods/_layers.py::split_layers
-#    - 生成式完整 SVG 拆层用 svgtools.split_svg_layers
-#    - 注册 MethodSpec
+# 2) 建方案文件夹 methods/<name>/：
+#    - method.json（name / display_name / stage / status / license / paper / adapter）
+#    - adapter.py：导出 NAME / METHOD（MethodSpec）/ run
+#      · 输入 png bytes / width / height
+#      · 返回 ExtractionResult(svg_body=..., svg_annotation=...)
+#      · 像素域分层复用 sota_real_img2cad.layers::split_layers
+#      · 生成式完整 SVG 拆层用 svgtools.split_svg_layers
+#    - adapter.py 用绝对 import（按路径加载）
 
 # 3) 跑全 12 条
 PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main run <name>
 
-# 4) 汇总（写 docs/methods/<name>/results/metrics.json 与 docs/metrics/raw/summary.json）
+# 4) 汇总（写 methods/<name>/results/metrics.json 与 docs/metrics/raw/summary.json）
 PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main report
 
-# 5) 写 docs/methods/<name>/README.md（并建 paper/ results/ data/），更新根 README 榜单
-#    进前二 → methods/；否则 → docs/appendix/
+# 5) 写 methods/<name>/README.md（并建 paper/ results/ data/），更新根 README 榜单
+#    进前二 → 主榜（status=leaderboard）；否则 → status=appendix 保留记录
 
 # 6) 重生成报告图 + 测试
 .venv/bin/python scripts/make_report_figures.py
@@ -102,12 +108,18 @@ PYTHONPATH=src .venv/bin/python -m sota_real_img2cad.cli.main report
 ### 4.1 方案文件夹（强制）
 
 ```
-docs/methods/<name>/
+methods/<name>/
+├── method.json   # name / display_name / stage / status / license / paper / adapter
+├── adapter.py    # 导出 NAME / METHOD（MethodSpec）/ run
 ├── README.md     # 方法 / 实测 / 优缺点 / 适用 / 复现 / 已知问题
 ├── paper/        # 论文 PDF + README（出处 / 链接 / 许可）
 ├── results/      # metrics.json + README（分风格数字 / 失败样本）
-└── data/         # README（输入 + outputs 产物路径）
+├── data/         # README（输入 + outputs 产物路径）
+├── outputs/      # 运行产物（不入库）
+└── weights/      # 方案权重（不入库）
 ```
+
+新增方案只需建一个目录；`registry.py` 会按 `method.json` 自动发现（`_` 开头的目录跳过）。
 
 ### 4.2 图表命名
 
@@ -117,7 +129,7 @@ docs/methods/<name>/
 | `docs/figures/gt_grid.png` | 两图层真值矩阵：GT 本体 / GT 标注 |
 | `docs/figures/result_grid.png` | 四种成果矩阵：VTracer / Local 的本体 + 标注 |
 | `data/screenshots/inputs/<style>/<id>.png` | 6 种变体输入 |
-| `outputs/<method>/svg/<style>/<id>_{body,annotation}.{svg,png}` | 方案两张输出 |
+| `methods/<method>/outputs/svg/<style>/<id>_{body,annotation}.{svg,png}` | 方案两张输出 |
 
 ### 4.3 指标命名
 
@@ -160,7 +172,7 @@ docs/methods/<name>/
 | 图片→CAD 库 | jpg-dwg | body 0.7242 / ann 0.5220（CAD-native 对照） |
 | 速度 | Local | 0.108 s（VTracer 0.320 s） |
 
-已移除：VFig-4B（12 条 9 条截断 / 语义重绘，见 `docs/methods/vfig/README.md`）。
+已移除：VFig-4B（12 条 9 条截断 / 语义重绘，见 `methods/vfig/README.md`）。
 
 不要覆盖这张表的历史结论，只在有新证据时修改，并在根 `README.md §7 变更记录` 写一行。
 
@@ -187,7 +199,7 @@ docs/methods/<name>/
 - [ ] `README.md`：两图层结论、总体 / 分风格表、数据预览、输出对比图、复现
 - [ ] `docs/overview.md`：任务 / 数据生成 / 6 种变体 / 评测口径 / 目录
 - [ ] `docs/io_contract.md`：两张输出 / manifest / 指标字段
-- [ ] `docs/methods/<name>/`：四件套齐全，`results/metrics.json` 已归档
+- [ ] `methods/<name>/`：四件套齐全，`results/metrics.json` 已归档
 - [ ] `docs/metrics/raw/summary.json` 与 README 数字一致
 - [ ] `docs/figures/`：`data_row.png` + `gt_grid.png` + `result_grid.png`，README 已引用
 - [ ] `pytest tests -q` 全绿

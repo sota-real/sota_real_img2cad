@@ -20,7 +20,7 @@ docs/metrics/raw/summary.json
 
 ## 规则
 
-- 方案专属逐条指标归档在 `docs/methods/<method>/results/metrics.json`；
+- 方案专属逐条指标归档在 `methods/<method>/results/metrics.json`；
 - 每个方案必须跑全 12 条（2 套 × 6 变体）才能进榜；
 - 历史证据不要覆盖；重跑后在根 README §变更记录写一行；
 - 某一层失败的样本不参与该层均值，但 `body_n` / `ann_n` / `errors` 必须保留；

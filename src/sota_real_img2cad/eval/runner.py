@@ -8,9 +8,10 @@ import subprocess
 import time
 from pathlib import Path
 
-from ..methods.base import get_method
+from ..base import load_image
 from ..metrics.raster import ink_mask, mask_metrics
 from ..paths import SCREENSHOT_DIR
+from ..registry import get_spec, load_adapter
 from ..svgtools import canonicalize_svg, render
 from ..types import ExtractionResult
 from .vram import VramSampler
@@ -90,7 +91,8 @@ def _gpu_baseline() -> float:
 
 def run_method(name: str, entries: list[dict], out_dir: Path, device: str = "cuda", repeats: int = 1,
                styles: list[str] | None = None, batch: str | None = None) -> list[dict]:
-    spec = get_method(name)
+    spec = get_spec(name)
+    adapter = load_adapter(name)
     out_dir.mkdir(parents=True, exist_ok=True)
     # 先清掉旧产物，避免失败的样本在报告里显示上一次的旧图。
     shutil.rmtree(out_dir / "svg", ignore_errors=True)
@@ -98,10 +100,8 @@ def run_method(name: str, entries: list[dict], out_dir: Path, device: str = "cud
     sampler = VramSampler() if spec.needs_gpu else None
     base = _gpu_baseline() if spec.needs_gpu else 0.0
     results: list[ExtractionResult] = []
-    if name == "unlimited_svg":  # 服务方案：整批送进容器；密集图自动拆瓦片，再按核心区拼回
-        from ..methods.base import load_image
-        from ..methods.unlimited_svg import run_many
-
+    run_many = getattr(adapter, "run_many", None)
+    if callable(run_many):  # 服务方案：整批送进容器；密集图自动拆瓦片，再按核心区拼回
         batch = batch or f"b{int(time.time())}"
         items = []
         for e in entries:
@@ -113,8 +113,6 @@ def run_method(name: str, entries: list[dict], out_dir: Path, device: str = "cud
     else:
         sampler.start() if sampler else None
         for e in entries:
-            from ..methods.base import load_image
-
             png, w, h = load_image(SCREENSHOT_DIR / e["png"])
             try:
                 r = spec.run(png, w, h, image_id=e["id"], style=e["style"], device=device, repeats=repeats)
